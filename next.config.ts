@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  experimental: {
+    // Disable static generation for API routes
+  },
+  images: {
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
